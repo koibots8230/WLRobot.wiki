@@ -1,0 +1,1 @@
+Look at the pages for extra information. If you can not find any information on this wiki that you are looking for message me on the club discord. Feel free to add pages as needed but try to keep information concise & try not to create new pages so that things stay simple and we do not have any navigational overload for other people using the wiki.
