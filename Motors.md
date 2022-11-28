@@ -1,4 +1,4 @@
-PORTS:
+PORTS for the WLRobot:
 0 - left back
 1 - right back
 2 - left front
