@@ -1,4 +1,4 @@
-Teams: Automation, Mechanical Interface, UI/Testing, Controls <br>
+Teams: Automation, Mechanical Interface, UI/Testing + Controls <br>
 ***Responsibilities*** <br>
 **Automation**: The code of the robot during the automative phase of the game <br>
 **Mechanical Interface**: Programming the functions for the working of mechanical subsystems, such as the implementation of PIDs or other mechanical code (such as, for example, a part that would respond according to a color detector). <br>
